@@ -1,5 +1,5 @@
 function mensaje(){
-    console.log("Bienvenido al sistema");
+    console.log("Sistema iniciado correctamente");
 }
 
 mensaje();
